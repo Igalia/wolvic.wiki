@@ -1,4 +1,7 @@
-# Firefox Reality 
+# Wolvic
+
+** Note this is currently a copy of the wiki from Firefox Reality that is in the process of being migrated/updated for Wolvic **
+
 Firefox Reality is a fast and secure browser from Mozilla that is designed for browsing the open web in Virtual Reality using standalone headsets. We have collaborated with content creators from around the globe to provide easy access to amazing VR experiences that can be enjoyed directly from Firefox Reality. 
 
 **[Mozilla's Mixed Reality Program](https://mixedreality.mozilla.org/firefox-reality)**
