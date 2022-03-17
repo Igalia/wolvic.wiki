@@ -1,0 +1,7 @@
+- [_Using Voice Search in Firefox Reality_](https://support.mozilla.org/en-US/kb/using-voice-search-firefox-reality)
+- [Mozilla Common Voice](https://voice.mozilla.org/)
+    - > **Common Voice is Mozilla's initiative to help teach machines how real people speak.**
+    - > Donate your voice to help make voice recognition open to everyone.
+    - [Common Voice's Message Board (on Mozilla Discourse)](https://discourse.mozilla.org/c/voice)
+- [Mozilla Research: Speech & Machine Learning](https://research.mozilla.org/machine-learning/)
+    - > Mozilla's speech-to-text engine uses deep-learning techniques to improve accuracy.
