@@ -6,7 +6,7 @@ Wolvic is a fast and secure browser from Igalia that is designed for browsing th
 
 
 ## User support
-- Support articles: [https://igalia.com/en/support/](https://igalia.com/en/support/)
+- Support articles: [https://wolvic.com/en/support/](https://wolvic.com/en/support/)
 
 
 ## Download
