@@ -1,1 +1,0 @@
-- [**User Documentation** (support.mozilla.org)](https://support.mozilla.org/products/firefox-reality)
