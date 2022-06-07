@@ -19,7 +19,7 @@ The commands in this tutorial should be entered into your command-line terminal.
 
 ADB, the Android Debug Bridge, is a command-line tool which allows you to perform a variety of different functions on your Android-based VR device remotely from your PC. We will be using its ability to install and uninstall apps.
 
-[Follow these instructions](https://github.com/MozillaReality/FirefoxReality/wiki/Developer-workflow:-install-ADB)
+[Follow these instructions](https://github.com/Igalia/wolvic/wiki/Developer-workflow:-install-ADB)
 
 ### Install Wolvic via adb
 
