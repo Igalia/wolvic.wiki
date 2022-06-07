@@ -27,7 +27,7 @@ You can debug on [any supported headset](https://github.com/Igalia/wolvic#setup-
     adb devices
     ```
 
-5. Install **desktop [Firefox](https://www.mozilla.org/en-US/firefox/new/)** on your PC, and launch it.
+5. Install **desktop [Firefox Nightly](https://www.mozilla.org/en-US/firefox/nightly/notes/)** on your PC, and launch it.
 
 ### `about:debugging`
 
