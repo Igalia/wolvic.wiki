@@ -1,6 +1,6 @@
 You can debug on [any supported headset](https://github.com/Igalia/wolvic#setup-instructions).
 
-## Remote Debugging
+## Enable Remote Debugging
 
 1. [Put your VR device into developer mode](Developer-workflow%3A-enabling-developer-mode-on-the-VR-device).
 
