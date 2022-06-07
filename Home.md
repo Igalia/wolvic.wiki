@@ -25,4 +25,4 @@ Or install Wolvic from the [Oculus mobile companion app](https://www.oculus.com/
 
 ## Release Notes
 
-* [Latest commits on `main` branch](https://github.com/Igalia/wolvic/commits/main)
+* [Wolvic 0.9.6](https://wolvic.com/blog/release_0.9.6/)
