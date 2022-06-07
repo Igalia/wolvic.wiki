@@ -1,4 +1,4 @@
-# Developing for VR
+## Developing for VR
 
 Wolvic is a great platform for developing awesome WebXR experiences. You can find a variety of information on WebXR development from developer portals including the Mozilla Developer Network.
 
