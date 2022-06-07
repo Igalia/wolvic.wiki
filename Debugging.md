@@ -1,13 +1,13 @@
-You can debug on [any supported headset](https://github.com/mozillareality/firefoxreality#setup-instructions).
+You can debug on [any supported headset](https://github.com/Igalia/wolvic#setup-instructions).
 
 ## Remote Debugging
 
 1. [Put your VR device into developer mode](Developer-workflow%3A-enabling-developer-mode-on-the-VR-device).
 
-2. Next, enable remote debugging in Firefox Reality's developer options:
+2. Next, enable remote debugging in Wolvic's developer options:
     1. Press the **gear icon** in the bottom of the tray to open the browser **Settings**.
     
-    ![open Settings from Firefox Reality’s tray](https://user-images.githubusercontent.com/203725/51964321-ffbf7d80-241a-11e9-9290-814d9b296ba8.png)
+    ![open Settings from Wolvic’s tray](https://user-images.githubusercontent.com/203725/51964321-ffbf7d80-241a-11e9-9290-814d9b296ba8.png)
     
     2. Press **Developer Options**.
     
@@ -19,9 +19,9 @@ You can debug on [any supported headset](https://github.com/mozillareality/firef
     
     ![Developer Options - enabled](https://user-images.githubusercontent.com/203725/51964344-12d24d80-241b-11e9-9994-02cbb365f988.png)
     
-3. [Install the Android Debug Bridge](https://github.com/MozillaReality/FirefoxReality/wiki/Developer-workflow:-install-ADB).
+3. [Install the Android Debug Bridge](https://github.com/Igalia/wolvic/wiki/Developer-workflow:-install-ADB).
 
-4. Plug in your VR device with a micro-USB cable to your PC’s USB port and from your PC, open the command-line **Terminal**, and if everything is successfully set up, you will see your headset listed when you run this command:
+4. Plug in your VR device with a cable to your PC’s USB port and from your PC, open the command-line **Terminal**, and if everything is successfully set up, you will see your headset listed when you run this command:
     
     ```
     adb devices
