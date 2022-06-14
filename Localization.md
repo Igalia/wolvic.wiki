@@ -24,14 +24,13 @@ Other languages that are community supported, or already partially supported fro
 * Polish (pl)
 * Swedish (sv-rSE)
 
-Localization works for user interface, voice search, and text entry. It is provided by volunteers coordinated by Wolvic's core development team.
-
-Whenever a new string is added to a localizable strings file (strings.xml, localpages.xml, …) a string description must be provided as a comment above the new string. The new string will be picked up by owners of each language and a translation will eventually be provided.
-
-
 # Localization
 
 Localization (often abbreviated to "L10n" in computing contexts) of Wolvic refers to the ongoing process of adapting Wolvic for a specific region or language by translating text and adding locale-specific components.
+
+Localization works for user interface, voice search, and text entry. It is provided by volunteers coordinated by Wolvic's core development team.
+
+Whenever a new string is added to a localizable strings file (strings.xml, localpages.xml, …) a string description must be provided as a comment above the new string. The new string will be picked up by owners of each language and a translation will eventually be provided.
 
 Wolvic L10n builds on the internationalization ("i18n") provided by the Android operating system. The most visible user-facing component of this is the language and script used in the user interface. All user-facing strings of text used in Wolvic are gathered into a strings XML file and the contents of this file are translated between supported languages. We are currently defining a semi-automated process to handle these translations.
 
