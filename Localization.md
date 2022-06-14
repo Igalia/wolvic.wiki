@@ -1,29 +1,28 @@
 Wolvic officially supports these languages:
 
-* Simplified Chinese (zh-rCN)
-* Traditional Chinese (zh-rTW)
+* Danish (da)
+* English UK (en-GB)
 * English US (en-US)
 * European Spanish (es-ES)
+* French (fr)
+* Finnish (fi)
+* Galician (es-GL)
+* Korean (ko)
+* Russian (ru)
+* Simplified Chinese (zh-rCN)
+* Spanish (es)
+* Traditional Chinese (zh-rTW)
 
 Other languages that are community supported, or already partially supported from Firefox Reality:
 
-* Danish (da)
 * Dutch (nl)
-* English UK (en-rGB)
-* Finnish (fi)
-* French (fr)
-* Galician (es-GL)
 * German (de)
 * Italian (it)
 * Japanese (ja)
-* Korean (ko)
 * Norwegian Bokmaal (nb-rNO)
 * Norwegian Nynorsk (nn-rNO)
 * Polish (pl)
-* Russian (ru)
-* Spanish (es)
 * Swedish (sv-rSE)
-
 
 Localization works for user interface, voice search, and text entry. It is provided by volunteers coordinated by Wolvic's core development team.
 
