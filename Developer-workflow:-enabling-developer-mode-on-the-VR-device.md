@@ -12,4 +12,11 @@ More detailed instructions can be found at https://headjack.io/tutorial/sideload
 
 # Huawei VR
 
-@TODO
+Enable developer mode on the Huawei Phone using the regular method for Android:
+
+1. Open `Settings` -> `About Phone`
+2. Click `Build number` a few times until Developer Option is enabled.
+
+After that, [sideloading](sideload) apps via ADB should be possible.
+
+More information is available in the [Android Documentation](https://developer.android.com/studio/debug/dev-options).
