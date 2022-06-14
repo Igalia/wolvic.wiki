@@ -13,7 +13,13 @@ https://developer.oculus.com/documentation/mobilesdk/latest/concepts/mobile-test
 
 ### Huawei VR
 
-(@TODO)
+First, if you have not already enabled local storage for Wolvic, do the following:
+
+1. Navigate to `Settings` > `Apps` > `Apps`.
+2. Search for “Wolvic”, tap `Wolvic` > `Permissions` > `Storage`.
+3. Select `enable`.
+
+Once that has been done, you can take a screenshot by pressing the trigger and circle (home) button simultaneously while in Wolvic. This should work both on 3dof and 6dof controllers. 
 
 ## Video capture
 ### Oculus
