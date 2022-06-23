@@ -7,6 +7,8 @@ Wolvic officially supports these languages:
 * French (fr)
 * Finnish (fi)
 * Galician (es-GL)
+* German (de)
+* Japanese (ja)
 * Korean (ko)
 * Russian (ru)
 * Simplified Chinese (zh-rCN)
@@ -16,9 +18,7 @@ Wolvic officially supports these languages:
 Other languages that are community supported, or already partially supported from Firefox Reality:
 
 * Dutch (nl)
-* German (de)
 * Italian (it)
-* Japanese (ja)
 * Norwegian Bokmaal (nb-rNO)
 * Norwegian Nynorsk (nn-rNO)
 * Polish (pl)
