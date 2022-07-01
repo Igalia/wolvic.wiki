@@ -13,7 +13,6 @@ Wolvic officially supports these languages:
 * Russian (ru)
 * Simplified Chinese (zh-rCN)
 * Spanish (es)
-* Traditional Chinese (zh-rTW)
 
 Other languages that are community supported, already partially supported from Firefox Reality, or being added:
 
@@ -26,6 +25,7 @@ Other languages that are community supported, already partially supported from F
 * Portuguese (pt-PT)
 * Ukrainian (uk_UA)
 * Swedish (sv-rSE)
+* Traditional Chinese (zh-rTW)
 
 # Localization
 
