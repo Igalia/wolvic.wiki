@@ -15,13 +15,16 @@ Wolvic officially supports these languages:
 * Spanish (es)
 * Traditional Chinese (zh-rTW)
 
-Other languages that are community supported, or already partially supported from Firefox Reality:
+Other languages that are community supported, already partially supported from Firefox Reality, or being added:
 
 * Dutch (nl)
 * Italian (it)
 * Norwegian Bokmaal (nb-rNO)
 * Norwegian Nynorsk (nn-rNO)
 * Polish (pl)
+* Brazilian Portuguese (pt-BR)
+* Portuguese (pt-PT)
+* Ukrainian (uk_UA)
 * Swedish (sv-rSE)
 
 # Localization
