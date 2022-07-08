@@ -44,10 +44,10 @@ Wolvic default language is English (en_US). If you wish to translate Wolvic you 
 To help translate Wolvic, follow these steps:
 
 1. Head over to https://weblate.org and sign up for a free account.
-2. During sign up process, or later from your profile page, list the language(s) you are able to translate English to.
-3. Follow the [Wolvic project at Weblate](https://hosted.weblate.org/projects/wolvic/wolvic/), so that it appears in your Dashboard, and start translating! 
+2. During the sign up process, or later from your profile page, list the language(s) you are able to translate English to.
+3. Follow the [Wolvic project at Weblate](https://hosted.weblate.org/projects/wolvic/wolvic/) (so that it appears in your Dashboard), and start translating! 
 
-If there are other ways you think you can contribute, we would be happy to hear about it. Please contact us at [Wolvic](https://wolvic.com).
+If there are other ways you think you can contribute, please contact us at [Wolvic](https://wolvic.com).
 
 # How it works internally
 
