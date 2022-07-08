@@ -35,7 +35,7 @@ These languages cannot currently be selected, but they may be added soon.
 
 # Contributing
 
-Do you think support for your preferred language and script can be supported or improved? You can contribute directly to this effort.
+Do you think support for your preferred language and script can be added or improved? You can directly contribute to this effort.
 
 Wolvic uses [Weblate](https://weblate.org), a Web-based localization service, where anyone can sign up for an account and start translating a multitude of projects, [including Wolvic](https://hosted.weblate.org/projects/wolvic/wolvic/).
 
