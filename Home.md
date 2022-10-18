@@ -23,6 +23,10 @@ Or install Wolvic from the [Oculus mobile companion app](https://www.oculus.com/
 
 ## Release Notes
 
+* [Wolvic 1.1.1](https://wolvic.com/blog/release_1.1.1/)
+* [Wolvic 1.1](https://wolvic.com/blog/release_1.1/)
+* [Wolvic 1.0.1](https://wolvic.com/blog/release_1.0.2/)
+* [Wolvic 1.0.1](https://wolvic.com/blog/release_1.0.1/)
 * [Wolvic 1.0.0](https://wolvic.com/blog/release_1.0.0/)
 * [Wolvic 0.9.6](https://wolvic.com/blog/release_0.9.6/)
 
