@@ -1,7 +1,5 @@
 # Wolvic
 
-**Note this is currently a copy of the wiki from Firefox Reality that is in the process of being migrated/updated for Wolvic**
-
 Wolvic is a fast and secure browser from Igalia that is designed for browsing the open web in Virtual Reality using standalone headsets. Learn more at [wolvic.com](https://wolvic.com/).
 
 
