@@ -30,3 +30,6 @@ Or install Wolvic from the [Oculus mobile companion app](https://www.oculus.com/
 * [Wolvic 1.0](https://wolvic.com/blog/release_1.0.0/)
 * [Wolvic 0.9.6](https://wolvic.com/blog/release_0.9.6/)
 
+## Roadmap
+
+* [Wolvic Roadmap](https://github.com/Igalia/wolvic/wiki/Roadmap)
