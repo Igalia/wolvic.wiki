@@ -19,6 +19,8 @@
 
 # 2023 achievements 
 
+* Lots of QA and bugfixing work
+* Video playback improvements
 * Initial hand tracking support
 * PWA Support
 * File upload and download
