@@ -15,19 +15,19 @@
 * Released a major version per quarter
 * New translations: 21 languages
 * Renewed project infrastructure
-* Supported devices: Oculus Quest 2 and Pro, Huawei VR Glass, HTC Vive Focus
+* Supported devices: Oculus Quest 2 and Pro, Huawei VR Glass, HTC Vive
 
-# Roadmap: short term (Q4 2022 - Q1 2023)
+# 2023 achievements 
 
-* Multi-backend architecture: Gecko + Chromium
 * Initial hand tracking support
 * PWA Support
 * File upload and download
-* Support for page zooming
-* New devices: Lynx R1 and very likely 2-3 more
+* Support for Pico devices
+* OpenXR backend by default in all the devices
 
 # Roadmap: mid term (Q2 2023 - Q4 2023)
 
+* Multi-backend architecture: Gecko + Chromium
 * Support for XRlayers
 * Enhanced hand tracking support
 * Initial AR features (passthrough support, projecting to a wall)
@@ -35,6 +35,8 @@
 * WebPayments integration
 * Better integration with peripherals
 * Prototyping 3D UI elements
+* Support for page zooming
+* New devices: Lynx R1 and Lenovo A3
 
 # Roadmap: long term (2024)
 
