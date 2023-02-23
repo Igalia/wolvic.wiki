@@ -10,8 +10,7 @@ Wolvic is a fast and secure browser from Igalia that is designed for browsing th
 ## Download
 On your standalone VR headset at the following stores:
 
-- [Huawei AppGallery (6dof)](https://appgallery.huawei.com/app/C105177629)
-- [Huawei AppGallery (3dof)](https://appgallery.huawei.com/app/C105546129)
+- [Huawei AppGallery](https://appgallery.huawei.com/app/C105177629)
 - [Oculus Store](https://www.oculus.com/experiences/quest/4812663595466206/)
 
 ### [Oculus Quest](https://www.oculus.com/quest/)
@@ -23,12 +22,7 @@ Or install Wolvic from the [Oculus mobile companion app](https://www.oculus.com/
 
 ## Release Notes
 
-* [Wolvic 1.1.1](https://wolvic.com/blog/release_1.1.1/)
-* [Wolvic 1.1](https://wolvic.com/blog/release_1.1/)
-* [Wolvic 1.0.1](https://wolvic.com/blog/release_1.0.2/)
-* [Wolvic 1.0.1](https://wolvic.com/blog/release_1.0.1/)
-* [Wolvic 1.0](https://wolvic.com/blog/release_1.0.0/)
-* [Wolvic 0.9.6](https://wolvic.com/blog/release_0.9.6/)
+* [Wolvic Release Notes](https://wolvic.com/blog/)
 
 ## Roadmap
 
