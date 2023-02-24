@@ -27,18 +27,21 @@
 * Support for Pico devices
 * OpenXR backend by default in all the devices
 
-# Roadmap: mid term (Q2 2023 - Q4 2023)
+# Roadmap: mid term (Q2-Q3 2023)
 
-* Multi-backend architecture: Gecko + Chromium
+* Multi-backend architecture: Gecko + Chromium (in progress)
+* Enhanced hand tracking support (in progress)
+* Initial AR features: passthrough support, projecting to a wall (in progress)
+* Prototyping 3D UI elements (in progress)
+* New devices: Lynx R1 and Lenovo A3 (in progress)
+* Support for page zooming
 * Support for XRlayers
-* Enhanced hand tracking support
-* Initial AR features (passthrough support, projecting to a wall)
+
+# Roadmap: mid term (Q4 2023)
+
 * Initial eye tracking support
 * WebPayments integration
 * Better integration with peripherals
-* Prototyping 3D UI elements
-* Support for page zooming
-* New devices: Lynx R1 and Lenovo A3
 
 # Roadmap: long term (2024)
 
