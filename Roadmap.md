@@ -26,6 +26,7 @@
 * File upload and download
 * Support for Pico devices
 * OpenXR backend by default in all the devices
+* Publishing Wolvic in the official Meta store
 
 # Roadmap: mid term (Q2-Q3 2023)
 
@@ -34,7 +35,6 @@
 * Initial AR features: passthrough support, projecting to a wall (in progress)
 * Prototyping 3D UI elements (in progress)
 * New devices: Lynx R1 and Lenovo A3 (in progress)
-* Publishing Wolvic in the official Meta store (in progress)
 * Publishing Wolvic in the official Pico store (in progress)
 * Support for page zooming
 * Support for XRlayers
