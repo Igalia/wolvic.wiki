@@ -29,7 +29,7 @@ Unplug the USB cable and check again that adb devices still shows one device (th
 
 The IP address of the phone can be checked in Settings -> About -> Status.
 
-6. Over to RenderDoc GUI, click again the remote server and check that RenderDoc server on the phone is opened, and the GUI shows status Server ready.
+6. Over to RenderDoc GUI, click again the remote server and check that RenderDoc server on the phone is opened, and the GUI shows status *Server ready*.
 
 7. On the launch settings of RenderDoc GUI, select the application to launch, should be `com.igalia.wolvic` for overseas version, `com.cn.igalia.wolvic` for China version.
 
