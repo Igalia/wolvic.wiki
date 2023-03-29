@@ -20,7 +20,7 @@ Note that the version in Debian repos (bullseye) doesn't work, since it is unabl
 
 ```
 $ adb tcpip 5555
-$ adb connect :5555
+$ adb connect <phone-ip-address>:5555
 ```
 
 Check that `adb devices` now report two devices.
