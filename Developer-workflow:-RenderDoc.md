@@ -39,7 +39,7 @@ Wolvic should open and capture should have started.
 
 ### Caveats
 
-- There is [an issue](https://github.com/baldurk/renderdoc/issues/2726) preventing RenderDoc to capture frames with Wolvic 1.2 and prior to running on HarmonyOS 2.0.
+- There is [an issue](https://github.com/baldurk/renderdoc/issues/2726) preventing RenderDoc to capture frames with Wolvic 1.2 and prior running on HarmonyOS 2.0.
 
 - On Harmony 3.0, Wolvic fails to run over RenderDoc, also preventing any frame capture. The issue is currently being investigated.  
 
