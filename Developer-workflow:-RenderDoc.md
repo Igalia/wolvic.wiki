@@ -1,8 +1,10 @@
 [RenderDoc](https://renderdoc.org/) is a stand-alone graphics debugger that allows quick and easy single-frame capture and detailed introspection of any application using Vulkan, D3D11, OpenGL & OpenGL ES or D3D12 across Windows, Linux, Android, or Nintendo Switch™.
 
-RenderDoc can be used to capture frames in Wolvic, in order to debug rendering and performance issues.
+RenderDoc can be used to capture frames in Wolvic over an `adb` interface, in order to debug rendering and performance issues.
 
 ## Huawei VR
+
+Following are the instructions to run RenderDoc with Wolvic on Huawei VR devices. These devices are a bit special because the HDM is connected to a phone over the USB port, so `adb` has to be connected to the phone over TCP-IP instead.   
 
 1. Download a recent version of RenderDoc, e.g, a nightly build from [the download page](https://renderdoc.org/builds).
 
