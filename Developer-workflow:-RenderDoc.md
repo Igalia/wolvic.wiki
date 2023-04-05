@@ -4,7 +4,7 @@ RenderDoc can be used to capture frames in Wolvic over an `adb` interface, in or
 
 ## Huawei VR
 
-Following are the instructions to run RenderDoc with Wolvic on Huawei VR devices. These devices are a bit special because the HDM is connected to a phone over the USB port, so `adb` has to be connected to the phone over TCP-IP instead.   
+Following are the instructions to run RenderDoc with Wolvic on Huawei VR devices. These devices are a bit special because the HMD is connected to a phone over the USB port, so `adb` has to be connected to the phone over TCP-IP instead.   
 
 1. Download a recent version of RenderDoc, e.g, a nightly build from [the download page](https://renderdoc.org/builds).
 
