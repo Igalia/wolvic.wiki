@@ -21,7 +21,7 @@ The `third_party` folder can be updated like this:
 
     pushd third_party && git fetch && git checkout main && git rebase origin/main && git submodule update --init --recursive --remote && popd
 
-Open the `wolvic` folder in Android Studio and wait for the project to sync. Then, select the following build variant:
+Open the `wolvic` folder in Android Studio and wait for the project to sync. Select the appropriate build variant for your device. For example, if you are developing on the Meta Quest:
 
     Module:  :app
     Active Build Variant:  oculusvrArm64WorldDebug
