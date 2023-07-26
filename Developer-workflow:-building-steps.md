@@ -144,6 +144,18 @@ If things have worked correctly, in the "Build" section (bottom bar) there shoul
 
     [substitute-local-geckoview] Will substitute GeckoView (geckoview-{nightly,beta}) with local GeckoView (geckoview-default) from …
 
+#### Cmake
+
+Bear in mind that Android Studio [will look](https://developer.android.com/studio/projects/install-ndk#vanilla_cmake) into the system's PATH for the appropriated version of the cmake binary. It's important to use the version provided by the Android SDK, so its important to avoid conflicts with the system's cmake. 
+
+Alternatively, it's possible to specify the cmake's path in the ```local.properties``` file:
+
+```
+# If you set this property, Gradle no longer uses PATH to find CMake.
+cmake.dir = "path-to-cmake
+
+```
+
 
 ### 10) Rebuild and install Wolvic
 
