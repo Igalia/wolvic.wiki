@@ -130,6 +130,11 @@ So the two lines to be added are:
     dependencySubstitutions.geckoviewTopsrcdir=/home/MY_NAME/Projects/wolvic/gecko-dev
     dependencySubstitutions.geckoviewTopobjdir=/home/MY_NAME/Projects/wolvic/gecko-dev/obj-aarch64-unknown-linux-android
 
+You also need to switch the gecko branch from `release` into `nightly` or `beta` in
+
+    /home/MY_NAME/Projects/wolvic/wolvic/local.properties/app/build.gradle
+
+substitute-local-geckoview will only substitute GeckoView nightly or beta branch with local GeckoView
 
 ### 8) Open the Wolvic project in Android Studio.
 
