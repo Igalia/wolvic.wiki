@@ -28,11 +28,11 @@
 * OpenXR backend by default in all the devices
 * Publishing Wolvic in the official Meta store
 * Publishing Wolvic in the official Pico store
+* Enhanced hand tracking support
 
-# Roadmap: mid term (Q2-Q3 2023)
+# Roadmap: mid term (Q3 2023)
 
 * Multi-backend architecture: Gecko + Chromium (in progress)
-* Enhanced hand tracking support (in progress)
 * Initial AR features: passthrough support, projecting to a wall (in progress)
 * Prototyping 3D UI elements (in progress)
 * New devices: Lynx R1 and Lenovo A3 (in progress)
