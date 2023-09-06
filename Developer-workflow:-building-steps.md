@@ -1,33 +1,25 @@
-# Building steps
+# Building Wolvic
 
-## Compiling Wolvic
+## 1. Get the code
 
-More details are available at 
-
-* https://github.com/Igalia/wolvic
-
-
-These are the basic commands:
-
-    git clone git@github.com:Igalia/wolvic.git
-
+    git clone https://github.com/Igalia/wolvic.git
     cd wolvic
-
     git clone https://github.com/Igalia/wolvic-third-parties.git third_party
-
     git submodule update --init --recursive
 
 The `third_party` folder can be updated like this:
 
     pushd third_party && git fetch && git checkout main && git rebase origin/main && git submodule update --init --recursive --remote && popd
 
-Open the `wolvic` folder in Android Studio and wait for the project to sync. Select the appropriate build variant for your device. For example, if you are developing on the Meta Quest:
+## 2. Setup Wolvic in Android Studio
+
+Open the `wolvic` folder in Android Studio and wait for the project to sync. Select the appropriate build variant for your device. For example, if you are developing for a Meta device:
 
     Module:  :app
     Active Build Variant:  oculusvrArm64WorldDebug
     Active ABI:  arm64-v8a
 
-Finally, compile with:
+## 3. Build
 
     Build > Make project
 
@@ -37,42 +29,45 @@ If you have already set up a device, you can now launch the app with:
 
     Run > Run 'app'
 
+(for additional details check the [github repo](https://github.com/Igalia/wolvic))
 
-## Optional: compiling Gecko
+# Building Gecko
 
-These are the instructions to compile the Gecko library and use it in
-Wolvic.
+These are the instructions to compile Gecko and use it in Wolvic. Gecko is Firefox's Web engine, the library that interprets the source code of a website and renders it on the screen.
 
-Gecko is Firefox's Web engine, the library that interprets the source code of a website and paints it on the screen.
+> **Note**: compiling Gecko is not strictly required to run Wolvic, which can also use a prebuilt binary from Maven. This is much faster than building Gecko but has the downside of not being able to run WebXR experiences.
 
-We had to add a few changes in the past, which is why Wolvic currently uses a fork of Gecko. Without these changes, at the moment Wolvic can
-not display VR experiences in the Web.
+## 1. Get the code
 
-Note: compiling Gecko is not strictly required to run Wolvic, which can also use the upstream version (but with limited functionality).
+### Wolvic v1.5 and later
 
-Our fork is located in this repository:
+    curl -O https://ftp.mozilla.org/pub/firefox/releases/116.0.3/source/firefox-116.0.3.source.tar.xz
+    tar -xf firefox-116.0.3.source.tar.xz
 
-*  https://github.com/Igalia/gecko-dev/
+    git clone https://github.com/Igalia/wolvic-gecko-patches.git
 
-Here are the instructions to compile it.
+    cd firefox-116.0.3
+    patch -p1 < ../wolvic-gecko-patches/116.0.3/*patch
 
-
-### 1) Get the code:
+### Wolvic before v1.5
 
     git clone git@github.com:Igalia/gecko-dev.git
-
-
-### 2) Enter the project folder:
-
     cd gecko-dev
-
-
-### 3) Change to the "FIREFOX_103_0_2_RELEASE" branch:
-
     git checkout FIREFOX_103_0_2_RELEASE
 
+Early versions of Wolvic used other branches. That is not very relevant now as it's becoming more and more difficult to get those old versions running in VR devices due to OS updates that broke the support for those versions.
 
-### 4) Configure the build with this tool:
+### Building a specific version of Wolvic
+
+Wolvic releases have been tagged since the beginning. The format of the tag names used is `vX.Y.Z` (note that the Wolvic repository still contains tags from the previous FirefoxReality project which do not start with the `v` character).
+
+You can build a specific version just by checking out a specific flag
+
+    git checkout vX.Y.Z
+
+Starting in the 1.3.x cycle, we have been also using release branches to backport fixes from main branch into the stable release branches. Currently you could find in the repo the following stable branches `release/1.3`, `release/1.4` and `release/1.5`.
+
+## 2. Configure the build
 
     ./mach bootstrap
 
@@ -85,74 +80,62 @@ The script will install a bunch of packages required to compile the project insi
 (The packages in `~/.mozbuild` take up several GB of space; if needed, it is safe to delete them after compiling the project).
 
 
-### 5) Edit the `mozconfig` file
+## 3. Edit the `mozconfig` file
 
 Edit the file `mozconfig` in the `gecko-dev` folder and ensure that these two lines are present and not in a comment:
 
     ac_add_options --enable-application=mobile/android
     ac_add_options --target=aarch64
 
+Optionally you could include the following
 
-### 6) Build Gecko
+    ac_add_options --enable-optimize --disable-debug --enable-geckoview-lite
 
-Build Gecko with:
+## 4. Build Gecko
 
     ./mach build
 
-(This will take a long time.)
+(This might take some time)
+
+## 5. Configure Wolvic
+
+Go to the folder with the Wolvic source code and add two new lines in the file `local.properties`
+
+    dependencySubstitutions.geckoviewTopsrcdir=PATH_TO_GECKO_SOURCES
+    dependencySubstitutions.geckoviewTopobjdir=PATH_TO_GECKO_SOURCES/obj-aarch64-unknown-linux-android
+
+These lines will tell Wolvic where to look for the alternative version of the library.
+
+For example, if the Wolvic source code is in
+
+    /home/USER/Projects/wolvic
+
+and the Gecko sources project are in
+
+    /home/USER/Projects/gecko-dev
+
+These two lines should be be added to `/home/USER/Projects/wolvic/local.properties`:
+
+    dependencySubstitutions.geckoviewTopsrcdir=/home/USER/Projects/gecko-dev
+    dependencySubstitutions.geckoviewTopobjdir=/home/USER/Projects/gecko-dev/obj-aarch64-unknown-linux-android
 
 
-### 7) Configure Wolvic
-
-Now, let's configure Wolvic to use the new library. Go to the folder with the Wolvic source code and add two new lines in the file `local.properties`
-
-    dependencySubstitutions.geckoviewTopsrcdir=<PATH TO gecko-dev>
-    dependencySubstitutions.geckoviewTopobjdir=<PATH TO gecko-dev>/obj-aarch64-unknown-linux-android
-
-These lines will tell Wolvic where to look for the alternative version
-of the library.
-
-
-For example, in my system the wolvic source code is in
-
-    /home/MY_NAME/Projects/wolvic/wolvic
-
-and the gecko-dev project is in
-
-    /home/MY_NAME/Projects/wolvic/gecko-dev
-
-The file to be modified is in
-
-    /home/MY_NAME/Projects/wolvic/wolvic/local.properties
-
-So the two lines to be added are:
-
-    dependencySubstitutions.geckoviewTopsrcdir=/home/MY_NAME/Projects/wolvic/gecko-dev
-    dependencySubstitutions.geckoviewTopobjdir=/home/MY_NAME/Projects/wolvic/gecko-dev/obj-aarch64-unknown-linux-android
-
-
-> **Note**  
-> If you are using gecko stable branch, you also need to switch the gecko branch from `release` into `nightly` or `beta` in
-> ```bash
-> /home/MY_NAME/Projects/wolvic/wolvic/local.properties/app/build.gradle
-> ```
+<!--
+> :warning: If you are using gecko stable branch, you also need to switch the gecko branch from `release` into `nightly` or `beta` in `/home/USER/Projects/wolvic/app/build.gradle`
 > substitute-local-geckoview will only substitute GeckoView nightly or beta branch with local GeckoView
+-->
 
-### 8) Open the Wolvic project in Android Studio.
-
-
-### 9) Update the project in Android Studio:
+### 6. Open and update Wolvic in Android Studio:
 
     File > Sync project with Gradle files
-    Build > Clean Project
     Build > Make Project
 
 If things have worked correctly, in the "Build" section (bottom bar) there should be a log line saying something like:
 
     [substitute-local-geckoview] Will substitute GeckoView (geckoview-{nightly,beta}) with local GeckoView (geckoview-default) from …
 
+<!--
 #### Cmake
-
 Bear in mind that Android Studio [will look](https://developer.android.com/studio/projects/install-ndk#vanilla_cmake) into the system's PATH for the appropriated version of the cmake binary. It's important to use the version provided by the Android SDK, so its important to avoid conflicts with the system's cmake. 
 
 Alternatively, it's possible to specify the cmake's path in the ```local.properties``` file:
@@ -160,10 +143,9 @@ Alternatively, it's possible to specify the cmake's path in the ```local.propert
 ```
 # If you set this property, Gradle no longer uses PATH to find CMake.
 cmake.dir = "path-to-cmake
-
 ```
+-->
 
+## 7. Run Wolvic in your device
 
-### 10) Rebuild and install Wolvic
-
-Rebuild and install Wolvic on your device, and check that VR experiences in the Web now work correctly.
+Run Wolvic on your device and check that WebXR experiences now work correctly.
