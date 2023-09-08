@@ -47,7 +47,11 @@ These are the instructions to compile Gecko and use it in Wolvic. Gecko is Firef
     git clone https://github.com/Igalia/wolvic-gecko-patches.git
 
     cd firefox-116.0.3
-    patch -p1 < ../wolvic-gecko-patches/gecko-116.0.3/*patch
+    find ../wolvic-gecko-patches/gecko-116.0.3/ -type f -name "*patch" -print0 | sort -z | xargs -t -n1 -0 patch -p1 -i
+
+<!--
+> Alternatively, if you use zsh you can simply do `patch -p1 < ../wolvic-gecko-patches/gecko-116.0.3/*patch`
+-->
 
 ### Wolvic before v1.5
 
