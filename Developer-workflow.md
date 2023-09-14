@@ -71,7 +71,18 @@ You can build a specific version just by checking out a specific flag
 
 Starting in the 1.3.x cycle, we have been also using release branches to backport fixes from main branch into the stable release branches. Currently you could find in the repo the following stable branches `release/1.3`, `release/1.4` and `release/1.5`.
 
-## 2. Configure the build
+## 2. Edit the `mozconfig` file
+
+Edit the file `mozconfig` in the `gecko-dev` folder and ensure that these two lines are present and not in a comment:
+
+    ac_add_options --enable-application=mobile/android
+    ac_add_options --target=aarch64
+
+Optionally you could include the following
+
+    ac_add_options --enable-optimize --disable-debug --enable-geckoview-lite
+
+## 3. Configure the build
 
     ./mach bootstrap
 
@@ -84,16 +95,6 @@ The script will install a bunch of packages required to compile the project insi
 (The packages in `~/.mozbuild` take up several GB of space; if needed, it is safe to delete them after compiling the project).
 
 
-## 3. Edit the `mozconfig` file
-
-Edit the file `mozconfig` in the `gecko-dev` folder and ensure that these two lines are present and not in a comment:
-
-    ac_add_options --enable-application=mobile/android
-    ac_add_options --target=aarch64
-
-Optionally you could include the following
-
-    ac_add_options --enable-optimize --disable-debug --enable-geckoview-lite
 
 ## 4. Build Gecko
 
