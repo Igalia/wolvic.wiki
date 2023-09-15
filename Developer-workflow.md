@@ -75,8 +75,8 @@ Starting in the 1.3.x cycle, we have been also using release branches to backpor
 
 Create the file `mozconfig` in the `gecko-dev` folder and add at least these two lines:
 
-    ac_add_options --enable-application=mobile/android
-    ac_add_options --target=aarch64
+    ac_add_options --enable-project=mobile/android
+    ac_add_options --target=aarch64 --enable-linker=lld
 
 Optionally you could include the following
 
