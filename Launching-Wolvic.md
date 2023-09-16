@@ -24,9 +24,11 @@ This strategy works well for a single device, however it is not always portable 
 
 ## Launching a `wolvic://` URI
 
-The second way to open Wolvic is to launch a `VIEW` intent for a data URI that begins with `wolvic://com.igalia.wolvic/`. Additional arguments can be added as parameters to that URI.
+The second way to open Wolvic is to launch a `VIEW` intent for a data URI that begins with `wolvic://com.igalia.wolvic/`:
 
-This is an example of the special data URI to open a particular website:
+    adb shell am start -a android.intent.action.VIEW -d "wolvic://com.igalia.wolvic/"
+
+Additional arguments, including the target URL, can be added as parameters to that URI:
 
     wolvic://com.igalia.wolvic/?url=moonrider.xyz
 
@@ -34,7 +36,7 @@ And the corresponding ADB command would be:
 
     adb shell am start -a android.intent.action.VIEW -d "wolvic://com.igalia.wolvic/\?url=moonrider.xyz"
 
-Other parameters may be appended to the data URI, for example this command will open the same webpage in kiosk mode:
+More than one parameter may be appended to the data URI, for example this command will open a particular webpage in kiosk mode:
 
     adb shell am start -a android.intent.action.VIEW -d "wolvic://com.igalia.wolvic/\?kiosk=true\&url=moonrider.xyz"
 
