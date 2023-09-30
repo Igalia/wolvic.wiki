@@ -41,12 +41,13 @@ These are the instructions to compile Gecko and use it in Wolvic. Gecko is Firef
 
 ### Wolvic v1.5 and later
 
-    curl -O https://ftp.mozilla.org/pub/firefox/releases/116.0.3/source/firefox-116.0.3.source.tar.xz
-    tar -xf firefox-116.0.3.source.tar.xz
+    VERSION=116.0.3
+    curl -O https://ftp.mozilla.org/pub/firefox/releases/$VERSION/source/firefox-$VERSION.source.tar.xz
+    tar -xf firefox-$VERSION.source.tar.xz
 
     git clone https://github.com/Igalia/wolvic-gecko-patches.git
 
-    cd firefox-116.0.3
+    cd firefox-$VERSION
     find ../wolvic-gecko-patches/gecko-116.0.3/ -type f -name "*patch" -print0 | sort -z | xargs -t -n1 -0 patch -p1 -i
 
 <!--
