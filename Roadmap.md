@@ -42,13 +42,13 @@
 * Better integration with peripherals
 * Support for page zooming
 * Support for XRlayers
-* WebPayments integration
 * Initial eye tracking support
-* Improved syncing
-* Improved password management
 * Advanced 3D UI elements
 * Advanced AR support
 
-# Roadmap: long term (2025)
+# Roadmap: long term
 
 * Prototype of a new backend: WPE/WebKit
+* Improved syncing
+* Improved password management
+* WebPayments integration
