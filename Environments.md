@@ -13,8 +13,13 @@ Environments should be produced in a [cubemap format](https://www.reddit.com/r/o
 
 You will then push that directory to the appropriate place on the device using `adb`. An example of pushing the `wolvic` skybox from the above directory is below:
 
-```
-$ adb push wolvic/* /storage/emulated/0/Android/data/com.igalia.wolvic/files/skybox
+```bash
+$ SKYBOXPATH=/storage/emulated/0/Android/data/com.igalia.wolvic/files/skybox
+# Remove current skybox files
+$ adb shell rm -r $SKYBOXPATH
+# Create the directory
+$ adb shell mkdir $SKYBOXPATH
+$ adb push wolvic/* $SKYBOXPATH
 ```
 
 # Enabling custom environments
