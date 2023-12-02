@@ -11,7 +11,7 @@ As long as **Enable Environment Override** is enabled, Wolvic will look in the `
 
 Environments should be produced in a [cubemap format](https://www.reddit.com/r/oculus/comments/9g8not/firefox_reality_10_rc_is_available/e64h7bv). There are a couple of **[examples in-tree](https://github.com/Igalia/wolvic/tree/main/app/src/main/assets/cubemap)**.
 
-You will then push that directory to the appropriate place on the device using `adb`. An example of pushing the `wolvic` skybox from the local PC folder to the above device directory is below:
+You can push those skyboxes to the above directory on the device using `adb`. An example of pushing the `wolvic` skybox from the local PC folder to the above device directory is below:
 
 ```bash
 $ SKYBOXPATH=/storage/emulated/0/Android/data/com.igalia.wolvic/files/skybox
