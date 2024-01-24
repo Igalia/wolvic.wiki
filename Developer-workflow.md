@@ -45,7 +45,7 @@ These are the instructions to compile Gecko and use it in Wolvic. Gecko is Firef
 | 1.6.x | 121.0.1 |
 | 1.5.x | 116.0.3 |
 | 1.1.x - 1.4.x | 103.0.2 |
-| =< 1.0.x | 96 |
+| <= 1.0.x | 96 |
 
 ### Wolvic v1.5 and later
 
