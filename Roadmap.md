@@ -32,7 +32,8 @@
 * Multi-backend architecture: Gecko + Chromium
 * Initial AR features: passthrough support
 * Initial prototyping of 3D UI elements
-* Publishin Wolvic in China mainland stores
+* Publishing Wolvic in China mainland stores
+* Support for the Oculus Quest 3
 
 # Roadmap: short term (H1 2024)
 
