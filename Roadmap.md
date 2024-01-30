@@ -36,11 +36,12 @@
 
 # Roadmap: short term (H1 2024)
 
-* Better integration with peripherals
+* First release of the Chromium backend (in progress)
+* Better integration with peripherals (in progress)
+* Advanced 3D UI elements (in progress)
+* New devices: Huawei Vision Glass, Lynx R1 and Lenovo A3 (in progress)
 * Support for page zooming
 * Advanced AR support: AR in WebXR, projecting to a wall
-* New devices: Huawei Vision Glass, Lynx R1 and Lenovo A3 (in progress)
-* Advanced 3D UI elements
 
 # Roadmap: mid term (H2 2024)
 
