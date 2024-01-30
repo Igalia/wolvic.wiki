@@ -29,26 +29,27 @@
 * Publishing Wolvic in the official Meta store
 * Publishing Wolvic in the official Pico store
 * Enhanced hand tracking support
+* Multi-backend architecture: Gecko + Chromium
+* Initial AR features: passthrough support
+* Initial prototyping of 3D UI elements
+* Publishin Wolvic in China mainland stores
 
-# Roadmap: short term (2023)
-
-* Multi-backend architecture: Gecko + Chromium (in progress)
-* Initial AR features: passthrough support, projecting to a wall (in progress)
-* Prototyping 3D UI elements (in progress)
-* New devices: Lynx R1 and Lenovo A3 (in progress)
-
-# Roadmap: mid term (2024)
+# Roadmap: short term (H1 2024)
 
 * Better integration with peripherals
 * Support for page zooming
+* Advanced AR support: AR in WebXR, projecting to a wall
+* New devices: Huawei Vision Glass, Lynx R1 and Lenovo A3 (in progress)
+* Advanced 3D UI elements
+
+# Roadmap: mid term (H2 2024)
+
 * Support for XRlayers
 * Initial eye tracking support
-* Advanced 3D UI elements
-* Advanced AR support
+* WebPayments integration
 
 # Roadmap: long term
 
 * Prototype of a new backend: WPE/WebKit
 * Improved syncing
 * Improved password management
-* WebPayments integration
