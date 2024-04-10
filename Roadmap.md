@@ -35,18 +35,22 @@
 * Publishing Wolvic in China mainland stores
 * Support for the Oculus Quest 3
 
+# 2024 achievements
+
+* First release of the Chromium backend
+* Support for page zooming (Chromium backend only)
+* Support for the MagicLeap 2 
+
 # Roadmap: short term (H1 2024)
 
-* First release of the Chromium backend (in progress)
 * Better integration with peripherals (in progress)
 * Advanced 3D UI elements (in progress)
 * New devices: Huawei Vision Glass, Lynx R1 and Lenovo A3 (in progress)
-* Support for page zooming
-* Advanced AR support: AR in WebXR, projecting to a wall
+* Advanced AR support: AR in WebXR, projecting to a wall (Chromium backend only)
 
 # Roadmap: mid term (H2 2024)
 
-* Support for XRlayers
+* Support for XRlayers (Chromium backend only)
 * Initial eye tracking support
 * WebPayments integration
 
@@ -55,3 +59,4 @@
 * Prototype of a new backend: WPE/WebKit
 * Improved syncing
 * Improved password management
+
