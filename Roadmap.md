@@ -35,7 +35,7 @@
 * Publishing Wolvic in China mainland stores
 * Support for the Oculus Quest 3
 
-# 2024 achievements
+# 2024 achievements
 
 * First release of the Chromium backend
 * Support for page zooming (Chromium backend only)
