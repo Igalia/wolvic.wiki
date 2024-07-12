@@ -7,7 +7,7 @@
     git clone https://github.com/Igalia/wolvic-third-parties.git third_party
     git submodule update --init --recursive
 
-The `third_party` folder can be updated like this:
+Afterwards, the `third_party` folder can be updated like this:
 
     pushd third_party && git fetch && git checkout main && git rebase origin/main && git submodule update --init --recursive --remote && popd
 
