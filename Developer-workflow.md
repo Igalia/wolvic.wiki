@@ -145,12 +145,12 @@ For example, if the Wolvic source code is in
 
 and the Gecko sources project are in
 
-    /home/USER/Projects/gecko-dev
+    /home/USER/Projects/firefox-127.0.1
 
 These two lines should be be added to `/home/USER/Projects/wolvic/local.properties`:
 
-    dependencySubstitutions.geckoviewTopsrcdir=/home/USER/Projects/gecko-dev
-    dependencySubstitutions.geckoviewTopobjdir=/home/USER/Projects/gecko-dev/obj-aarch64-unknown-linux-android
+    dependencySubstitutions.geckoviewTopsrcdir=/home/USER/Projects/firefox-127.0.1
+    dependencySubstitutions.geckoviewTopobjdir=/home/USER/Projects/firefox-127.0.1/obj-aarch64-unknown-linux-android
 
 
 <!--
