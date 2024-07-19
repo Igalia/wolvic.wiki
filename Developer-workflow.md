@@ -61,7 +61,7 @@ These are the instructions to compile Gecko and use it in Wolvic.
 | 1.1.x - 1.4.x | 103.0.2 |
 | <= 1.0.x | 96 |
 
-### Wolvic v1.5 and later
+### Gecko sources in Wolvic v1.5 and later
 
 > **Note**: because of recent changes to Mozilla's build system, we recommend using a newer release of Firefox that can find all the required tools and libraries. We also recommend adding the downloaded code to version control.
 
@@ -81,7 +81,7 @@ These are the instructions to compile Gecko and use it in Wolvic.
 > Alternatively, if you use zsh you can simply do `patch -p1 < ../wolvic-gecko-patches/gecko-$VERSION/*patch`
 -->
 
-### Wolvic before v1.5
+### (Deprecated) Gecko sources in Wolvic before v1.5
 
     git clone git@github.com:Igalia/gecko-dev.git
     cd gecko-dev
