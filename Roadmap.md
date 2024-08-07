@@ -49,12 +49,12 @@
 * Better integration with peripherals (in progress)
 * Advanced 3D UI elements (in progress)
 * New devices: Lynx R1 and Lenovo A3 (in progress)
-* Advanced AR support: projecting to a wall (Chromium backend only)
-* Support for XRlayers (Chromium backend only)
 * WebPayments integration
+* Support for XRlayers (Chromium backend only)
 
 # Roadmap: long term
 
+* Advanced AR support: projecting to a wall (Chromium backend only)
 * Prototype of a new backend: WPE/WebKit
 * Improved syncing
 * Improved password management
