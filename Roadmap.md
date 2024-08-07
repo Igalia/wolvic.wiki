@@ -40,18 +40,17 @@
 * First release of the Chromium backend
 * Support for page zooming (Chromium backend only)
 * Support for the MagicLeap 2 
+* Support for the Huawei Vision Glass
+* Initial eye tracking support (only for devices that support it)
+* Augmented reality support inside WebXR (Chromium backend only)
 
-# Roadmap: short term (H1 2024)
+# Roadmap: short term (H2 2024)
 
 * Better integration with peripherals (in progress)
 * Advanced 3D UI elements (in progress)
-* New devices: Huawei Vision Glass, Lynx R1 and Lenovo A3 (in progress)
-* Advanced AR support: AR in WebXR, projecting to a wall (Chromium backend only)
-
-# Roadmap: mid term (H2 2024)
-
+* New devices: Lynx R1 and Lenovo A3 (in progress)
+* Advanced AR support: projecting to a wall (Chromium backend only)
 * Support for XRlayers (Chromium backend only)
-* Initial eye tracking support
 * WebPayments integration
 
 # Roadmap: long term
