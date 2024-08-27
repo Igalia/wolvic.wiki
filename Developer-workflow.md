@@ -72,9 +72,6 @@ These are the instructions to compile Gecko and use it in Wolvic.
     git clone https://github.com/Igalia/wolvic-gecko-patches.git
 
     cd firefox-$VERSION
-    git init
-    git add .
-    git commit -m "Initial commit"
     find ../wolvic-gecko-patches/gecko-$VERSION/ -type f -name "*patch" -print0 | sort -z | xargs -t -n1 -0 patch -p1 -i
 
 <!--
