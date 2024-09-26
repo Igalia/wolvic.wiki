@@ -43,19 +43,23 @@
 * Support for the Huawei Vision Glass
 * Initial eye tracking support (only for devices that support it)
 * Augmented reality support inside WebXR (Chromium backend only)
+* Better integration with peripherals
+* Release of the 1.0 version of the Chromium backend
+* Option to open a WebXR experience directly
 
 # Roadmap: short term (H2 2024)
 
-* Better integration with peripherals (in progress)
 * Advanced 3D UI elements (in progress)
-* New devices: Lynx R1 and Lenovo A3 (in progress)
-* WebPayments integration
-* Support for XRlayers (Chromium backend only)
+  - Improved tab support
+  - Improved library and tray 
+  - Improved start page
+* Basic WebPayments integration (in progress)
+* Support for XRlayers (Chromium backend only) (in progress)
 
 # Roadmap: long term
 
 * Advanced AR support: projecting to a wall (Chromium backend only)
-* Prototype of a new backend: WPE/WebKit
+* Advanced WebPayments support
 * Improved syncing
 * Improved password management
 
