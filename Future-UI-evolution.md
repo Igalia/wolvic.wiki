@@ -1,42 +1,43 @@
 ## Index
 
-- Introduction: current UI
-- 1 — Window management
+- Introduction: Current UI
+- 1 — Window Management
   - 1.0 — Concerns
-  - 1.1 — Proposal: window management flexibility
-  - 1.2 — Persistence
-  - 1.3 — Window handle
-  - 1.4 — Proposal: vertical alignment
-  - 1.5 — Proposal: enlarge workspace
+  - 1.1 — Proposal: Window Management Flexibility
+  - 1.2 — Ongoing: Persistence
+  - 1.3 — Ongoing: Direct Manipulation
+  - 1.4 — Implemented: Vertical Alignment
+  - 1.5 — Implemented: Enlarge Workspace
 - 2 — Tabs
   - 2.0 — Concerns
-  - 2.1 — Proposal: tabs on the side
-  - 2.2 — Proposal: tabs and windows
-  - 2.3 — Proposal: sorting criteria
-  - 2.4 — Proposal: tab customisation
+  - 2.1 — Ongoing: Tabs Location
+  - 2.2 — Ongoing: Tabs Customisation
+  - 2.3 — Proposal: Relationship between Tabs and Windows
+  - 2.4 — Proposal: Sorting Criteria
+  - 2.5 — Proposal: Spaces
 - 3 — Library
   - 3.0 — Concerns
-  - 3.1 — Proposal: reorganize Library
-  - 3.2 — Proposal: search
+  - 3.1 — Proposal: Reorganize Library
+  - 3.2 — Proposal: Search Library
 - 4 — Web apps
   - 4.0 — Concerns
-  - 4.1 — Alternative proposal: tray
-  - 4.2 — Alternative proposal: pinned tabs
-  - 4.3 — Alternative proposal: right side
+  - 4.1 — Alternative proposal: Tray Button
+  - 4.2 — Alternative proposal: Tray Launchers
+  - 4.3 — Alternative proposal: Pinned Tabs
+  - 4.4 — Alternative proposal: Right Side
 - 5 — Content
-  - 5.1 — Proposal: New Tab page
-  - 5.2 — Proposal: Zoom buttons
+  - 5.1 — Proposal: New Tab
+  - 5.2 — Implemented: Page Zoom (Chromium)
 - 6 — Summary
-- 7 — Planning
 
-## Introduction: current UI
+
+## Introduction: Current UI
+
+This document discusses existing opportunities for the improvement and evolution of the Wolvic user interface. It has been updated to note those proposals which have already been implemented.
 
 Browser window and tray.
 
-
 ![456fb0e1-1b84-4080-9e52-fc3cb23902b8](https://github.com/Igalia/wolvic/assets/1412060/9b293acc-0c3d-4824-a6b5-2c50f5c2845f)
-
-
 
 Windows are placed on a cylinder around the user. 
 
@@ -44,47 +45,27 @@ Up to 3 windows can be open at the same time.
 
 ![accae12e-1039-45a4-b41f-f11805e69019](https://github.com/Igalia/wolvic/assets/1412060/87ea95c3-2008-4fa9-b1d3-1a2e17d815ff)
 
-
 If we "unroll" that cylinder, we get:
-
 
 ![96a04e70-0de4-4361-b1db-3006070971f9](https://github.com/Igalia/wolvic/assets/1412060/5c9618e2-ed3c-49ae-8066-e1f4faf85105)
 
 
 ## 1 — Window management
 
+### 1.0 — ☁️ Concerns
 
-### 1.0 — Concerns
+The overarching concern is that the user has limited control over browser windows:
 
-There is limited control over browser windows.
-
-The maximum number of windows is limited to 3, regardless of their size.
-
-Regular windows:
-
-
-![7454afc0-9c82-4ada-bf70-78950145748d](https://github.com/Igalia/wolvic/assets/1412060/8e3b4766-0184-4d3f-af5b-a04e5d8831e7)
-
-Small windows:
-
-
-![4989731a-e45e-412a-b28c-962177cdba0b](https://github.com/Igalia/wolvic/assets/1412060/9d5576ed-865e-438b-9188-d6bd24d55257)
-
-Windows only grow upwards and can not be aligned vertically.
-
-![8af34436-0d4a-4fee-a3ab-b5abfd379585](https://github.com/Igalia/wolvic/assets/1412060/706a03f3-5a70-4d2c-ba22-7defe28a693e)
-
-
-Windows can only be placed side by side.
-
-Windows are situated at a fixed distance; it is not possible to move windows "farther".
-
-It is possible to reorder windows, but the UI is a bit confusing.
+- The maximum **number of windows is limited to three**, regardless of their size.
+- Windows can only be placed **side by side in a circle** around the user.
+- It is possible but **confusing to reorder windows**.
 
 
 ### 1.1 — Proposal: window management flexibility
 
 Allow more flexibility when placing windows around the user.
+
+#### Cilinder
 
 One approach could be to divide the cylinder in smaller sections and allow a window to span several of these.
 
@@ -92,65 +73,86 @@ This is just an attempt to illustrate this idea:
 
 ![ff2975f5-f90a-4ae2-ba49-da446ebdbd5c](https://github.com/Igalia/wolvic/assets/1412060/184598b4-eb5c-48b0-b7e8-7aa1038edec6)
 
-
-
 If we "unroll" the cylinder:
 
 ![1db4cfe0-32a8-4141-bdb9-245795c16483](https://github.com/Igalia/wolvic/assets/1412060/19e258eb-c0c7-4b56-8ee8-830f05f81718)
 
 
-### 1.2 — Persistence
+#### Spatial
+
+Depending on platform support, our window management should consider the possibility of placing windows in specific locations of the physical space around the user.
+
+
+### 1.2 — 🛠️ Ongoing: Persistence
 
 The number of windows and their placements are preserved between executions of the app.
 
 This functionality is already available in Wolvic, but it will need to be extended to cover more complex windows layouts.
 
-### 1.3 — Window handle
 
-Provide functionality in the top bar that allows for the direct manipulation of windows.
+### 1.3 — 🛠️ Ongoing: Direct Manipulation
 
-The top bar includes a handle so windows can be "grabbed" and moved in the space, as well as a button to close the window.
+Provide functionality that allows for the direct manipulation of windows.
 
-One possible way to implement this could be with a bar above the window, like other VR enviroments do:
+#### ✅ Implemented: Handle Button
+
+[Since Wolvic 1.5.2](https://wolvic.com/blog/release_1.5.2/) it is possible to move windows around the user. The UI to do this is a "handle" button at the bottom of the window.
+
+![move-handle-1](https://github.com/user-attachments/assets/f55630f6-064d-4d55-be9c-b783b7668a17)
+
+![move-handle-2](https://github.com/user-attachments/assets/e88bab77-c417-469b-b37d-4b0450657635)
+
+
+#### Alternative: Window handle
+
+One alternative could be that the top bar includes a handle so windows can be "grabbed" and moved in the space, as well as a button to close the window.
 
 
 ![](https://github.com/Igalia/wolvic/assets/1412060/f7b7f945-de6e-4ec8-a807-a30376456af4)
 
 
+#### Alternative: Gestures
+
+Complementary to the above, we could use the "grab" button in the controller and/or a specific hand gesture as a shortcut for dragging windows into new positions.
+
 
 #### Question: "reorder" mode?
 
-
 "Reorder" mode: our current reizing mode could be extended so it also allows you to resize and rearrange the windows in the workspace.
 
-Closing and moving windows should be doable without entering this mode, so the most common cases for window management are more reachable.
+Ideally, closing and moving windows should be doable without entering this mode, so the most common cases for window management are more reachable.
 
 
-### 1.4 — Proposal: vertical alignment
+### 1.4 — ✅ Implemented: Vertical Alignment
 
-Make it possible to align windows vertically:
+[Since Wolvic 1.5.2](https://wolvic.com/blog/release_1.5.2/) it is possible to align windows vertically:
+
 
 ![e9565d99-b863-42dd-9525-50ebca095134](https://github.com/Igalia/wolvic/assets/1412060/0fac2763-0a3e-4894-a131-4d02b18a7483)
 
+![vertical-align](https://github.com/user-attachments/assets/12fefc13-967e-48f3-b13a-c0ce0f5ac35d)
 
 
-### 1.5 — Proposal: enlarge workspace
 
-Let the user make the cylinder wider, allowing for more and larger browser windows.
+
+### 1.5 — ✅ Implemented: Enlarge Workspace
+
+[Since Wolvic 1.5.2](https://wolvic.com/blog/release_1.5.2/) it is possible to make the cylinder wider:
 
 ![91742b77-4686-4ed1-a8c3-f4ce2467ac90](https://github.com/Igalia/wolvic/assets/1412060/0ba4edc7-2bbf-4d23-8607-02f16f86c035)
 
+![window-distance](https://github.com/user-attachments/assets/c1878a71-cb9c-4dc0-a0c0-516fd3274be1)
 
 
 ## 2 — Tabs
 
-### 2.0 — Concerns
+### 2.0 — ☁️ Concerns
 
 #### Switching between open tabs
 
 Switching between tabs requires users to:
 
-- click to open the Tabs dialog
+- click on the Tray to open the Tabs dialog
 - find the desired tab
 - click on it
 
@@ -169,44 +171,65 @@ When you close a window, you only close the one tab that it was showing.
 
 Currently our list of tabs is sorted by the most recently used, causing the entire list to be rearranged every time a new tab is selected.
 
-### 2.1 — Proposal: tabs on the side
 
-My suggestion it to position the list of tabs on the side of the window, within the user's peripheral vision. This would make it easier for users to see which tabs are open without obstructing the page they are currently visiting.
 
-![2d7055ca-c170-45f1-9f6d-bd66a539e4a4](https://github.com/Igalia/wolvic/assets/1412060/c4d144a8-c962-4d7c-adcc-051ece837104)
+### 2.1 — 🛠️ Ongoing: Tabs Location
+
+Support placing tabs on the top and the side of the window.
+
+![horizontal-tabs](https://github.com/user-attachments/assets/ea184b6a-3a35-4ee4-8f84-e4bd5c79a19a)
+
+![vertical-tabs](https://github.com/user-attachments/assets/7d9070f0-9eb8-4bf1-a512-dbcdf0521380)
+
+This is currently being implemented in https://github.com/Igalia/wolvic/pull/1468
 
 
 #### Question
 
-Are tabs in non-active windows always visible? (See section 7 for a comparison)
+Are tabs in non-active windows always visible?
+
+### 2.2 — 🛠️ Ongoing: Tabs Customisation
+
+**Customize tab behaviour**: allow users to choose between the current system, tabs on the side, and tabs on top of the window.
 
 
+![tabs-location-settings](https://github.com/user-attachments/assets/644ce9c9-93b9-4653-acf1-8ac513147a3f)
 
-### 2.2 — Proposal: tabs and windows
+
+This is currently being implemented in https://github.com/Igalia/wolvic/pull/1468
+
+
+### 2.3 — 💡 Proposal: Relationship between Tabs and Windows
 
 **Associate each tab with a window**, which is more similar to how browser windows work on other platforms.
 
-**Drag tabs** to another window to move them. Drag tabs to an emtpy space to open a new window there.
+**Drag tabs** to another window to move them. Drag tabs to an empty space to open a new window there.
 
 
-
-### 2.3 — Proposal: sorting criteria
+### 2.4 — 💡 Proposal: Sorting Criteria
 
 **Customize the criteria for sorting tabs**.
 
-### 2.4 — Proposal: tab customisation
 
-**Customize tab behaviour**: allow users to choose between the current system, tabs on the side, and tabs on top of the window.
+
+### 2.5 — 💡 Proposal: Spaces
+
+We are exploring ways to allow users to organize their windows and tabs into distinct groups or workspaces ("spaces"), creating a clearer and more structured browsing experience. The goal is to allow users to create separate spaces for different tasks, projects, or topics they are working on.
+
+Taking advantage of the VR environment, each space will function as a container that holds specific windows and tabs related to a particular context.
+
 
 #### Question
 
 For simplicity and performance, currently we pause media playback when the user leaves a tab. Would it be fine to preserve this behaviour?
 
-If you wanted to e.g. have music playing in the background, you would need to have that website open in another window. Perhaps that would be fine? It seems to fit well with the idea of some webapps being always visible in smaller side windows.
+If you wanted to e.g. have music playing in the background, you would need to have that website open in another window. Perhaps that would be fine? It seems to fit well with the idea of some Web Apps being always visible in smaller side windows.
+
+
 
 ## 3 — Library
 
-### 3.0 — Concerns
+### 3.0 — ☁️ Concerns
 
 The Library is available from the tray and includes different kinds of stuff: bookmarks, downloads, history, extensions, etc.
 
@@ -214,7 +237,7 @@ It might not be obvious to the user that she has to open the "Library" to reach 
 
 It is also not obvious what is the relationship between each type of content in the Library.
 
-### 3.1 — Proposal: reorganize Library
+### 3.1 — 💡 Proposal: Reorganize Library
 
 Break up the Library and move its components to different places, where each of them makes more sense:
 
@@ -249,15 +272,18 @@ The list of Web Apps is always available from a launcher (see below), which incl
 
 Extensions get their own section in the Settings.
 
-### 3.2 — Proposal: search
+### 3.2 — 💡 Proposal: Search Library
 
-We already have search functionality for bookmarks, but at the moment we just use it for suggestions in the URL bar.
+We already have search functionality for Bookmarks, but at the moment we just use it for suggestions in the URL bar.
 
-The downloads storage also supports search, so it wouldn't be hard to add that functionality to the UI. Same for the history.
+The backends used for History and Downloads also support search.
+
+As seen in the sketches above, our intention is to add search functionality to Bookmarks, History, and Downloads.
+
 
 ## 4 — Web apps
 
-### 4.0 — Concerns
+### 4.1 — 💡 Alternative proposal: Tray Button
 
 We are not making the most out of Web apps yet: they need to be easily available and present themselves as if they are "real" apps.
 
@@ -265,8 +291,16 @@ Web Apps should be available from an "App launcher" that makes them look as if t
 
 We are still deciding where this element would be. The following are some possibilities.
 
+### 4.1 — 💡 Alternative proposal: Tray Button
 
-### 4.1 — Alternative proposal: tray
+Add one dedicated button in the Tray to access the list of existing Web apps.
+
+Maybe we could use the concept of "Shortcuts" here.
+
+![webapps-tray-button](https://github.com/user-attachments/assets/4d7d2199-7b07-471c-83a9-4c8c32bc5928)
+
+
+### 4.2 — 💡 Alternative proposal: Tray Launchers
 
 Web apps are presented as launchers in the tray. This can be similar to the new system tray on Oculus.
 
@@ -274,14 +308,12 @@ Web apps are presented as launchers in the tray. This can be similar to the new 
 ![57593712-3025-4038-9ac1-add1d14f2ca0](https://github.com/Igalia/wolvic/assets/1412060/02e68108-e7bd-4004-97a5-c059b4773df5)
 
 
-
-
 This is one possibility, just for illustration:
 
 ![](https://github.com/Igalia/wolvic/assets/1412060/19e93a64-8525-4fa9-9e9e-cfa3683243ac)
 
 
-The idea is that the user would open webapps from these launchers (or focus them if they are already open) and then handle the websites as another window/tab.
+The idea is that the user would open Web Apps from these launchers (or focus them if they are already open) and then handle the websites as another window/tab.
 
 Note the Edit button on the bottom right: it would open the UI to configure the list of Web Apps.
 
@@ -293,7 +325,7 @@ Web apps are "pinned tabs" in the tab list, like in the desktop. Clicking an Web
 
 
 
-### 4.3 — Alternative proposal: right side
+### 4.4 — 💡 Alternative proposal: Right Side
 
 Similar to the previous one, but Web App links are placed along the right side of the window.
 
@@ -305,7 +337,7 @@ Similar to the previous one, but Web App links are placed along the right side o
 
 ## 5 — Content
 
-### 5.1 — Proposal: New Tab page
+### 5.1 — 💡 Proposal: New Tab
 
 A New Tab page is a good place to have a search bar, links to the most used sites, bookmarks, etc. and it also gives us a good place to notify the user when the version is updated.
 
@@ -315,26 +347,21 @@ For example, this is how Firefox does it:
 ![46174bc4-252d-4073-9ba8-6bb1bc999c28](https://github.com/Igalia/wolvic/assets/1412060/231d72bb-cf90-42c1-83ab-94d1eb5888f3)
 
 
-### 5.2 — Proposal: Zoom buttons
+### 5.2 — ✅ Implemented: Page Zoom (Chromium)
 
-Once we have completed the migration to Chromium, we will be able to include zoom buttons in the UI.
+The Chromium-based version of Wolvic supports zoom buttons in the UI.
 
-It might also be interesting to have a gesture for zooming in and out, e.g. getting your index fingers closer or father apart.
- 
-![](https://github.com/Igalia/wolvic/assets/1412060/00806749-84b2-49ae-aa61-368bc46c5176)
+![zoom-075](https://github.com/user-attachments/assets/e6ba4051-a667-47be-8561-429811d0a6ed)
 
+![z00m-100](https://github.com/user-attachments/assets/9df5cd84-a1bb-4d98-bd05-ed032370ab95)
+
+![zoom0125](https://github.com/user-attachments/assets/c8fa3da9-c228-41ef-bb5d-df30ca43c992)
 
 
 
 ## 6 — Summary
 
 A vision of how some of the ideas above could be combined to evolve the UI of Wolvic:
-
-![](https://github.com/Igalia/wolvic/assets/1412060/d7f35677-30fc-423f-b4f0-7d1b75a03087)
-
-
-
-An alternative where the tab lists of non-active windows are hidden:
 
 ![](https://github.com/Igalia/wolvic/assets/1412060/cd56b801-6a31-4eca-b81f-43e72a1f6b7a)
 
