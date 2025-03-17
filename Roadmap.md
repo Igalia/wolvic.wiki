@@ -49,13 +49,14 @@
 
 # 2025 achievements
 
+* Continued supporting all the previous devices
 * Advanced 3D UI elements
   - Improved tab support
   - Improved library and tray 
   - Improved start page
 * Basic WebPayments integration
 
-# Roadmap: main goals for 2025
+# Roadmap: main goals for 2025
 
 * Support for XRlayers (Chromium backend only) 
 * Support for browser extensions (Chromium backend)
