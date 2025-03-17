@@ -47,14 +47,18 @@
 * Release of the 1.0 version of the Chromium backend
 * Option to open a WebXR experience directly
 
-# Roadmap: short term (H2 2024)
+# 2025 achievements
 
-* Advanced 3D UI elements (in progress)
+* Advanced 3D UI elements
   - Improved tab support
   - Improved library and tray 
   - Improved start page
-* Basic WebPayments integration (in progress)
-* Support for XRlayers (Chromium backend only) (in progress)
+* Basic WebPayments integration
+
+# Roadmap: main goals for 2025
+
+* Support for XRlayers (Chromium backend only) 
+* Support for browser extensions (Chromium backend)
 
 # Roadmap: long term
 
