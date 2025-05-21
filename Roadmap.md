@@ -46,23 +46,35 @@
 * Better integration with peripherals
 * Release of the 1.0 version of the Chromium backend
 * Option to open a WebXR experience directly
+* Support fullscreen vertical videos
+* Auto-completion support for Latin keyboards
+* Better responsiveness and stability of keyboard input
+* Support for the Pico Neo3
+* New environments
 
 # 2025 achievements
 
-* Continued supporting all the previous devices
+* Improved support for the official devices
+* Lot of effort has been devoted to polish the UI
+* Many improvements related to the reliability of Wolvic
 * Advanced 3D UI elements
-  - Improved tab support
+  - Improved tab support: new tab bar
   - Improved library and tray 
   - Improved start page
 * Basic WebPayments integration
+* Move bar under the window allows it to be easily repositioned
+* Multiple improvements to the Settings
+* Gecko updated to a more recent version
+* Find in page (Chromium backend)
 
-# Roadmap: main goals for 2025
+# Roadmap: main goals for H2 2025
+
+* Support for browser extensions (Chromium backend)
+* Upgrade to a newer version of Chromium (Chromium backend)
+
+# Roadmap: longer term
 
 * Support for XRlayers (Chromium backend only) 
-* Support for browser extensions (Chromium backend)
-
-# Roadmap: long term
-
 * Advanced AR support: projecting to a wall (Chromium backend only)
 * Advanced WebPayments support
 * Improved syncing
