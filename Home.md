@@ -27,6 +27,6 @@ Stores:
 
 ### Bluetooth peripherals 
 
-- [Mouse support](/mouse_support) 
+- [Mouse support](/Igalia/wolvic/wiki/Bluetooth-Mouse-support-in-Wolvic) 
 
 
