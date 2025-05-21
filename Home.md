@@ -22,3 +22,11 @@ Stores:
 ## User support
 
 - Support articles: [https://wolvic.com/en/support/](https://wolvic.com/en/support/)
+
+## Development documentation
+
+### Bluetooth peripherals 
+
+- [Mouse support](/mouse_support) 
+
+
