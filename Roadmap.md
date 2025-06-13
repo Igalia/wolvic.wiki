@@ -79,4 +79,5 @@
 * Advanced WebPayments support
 * Improved syncing
 * Improved password management
+* In-browser AI assistance 
 
