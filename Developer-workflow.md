@@ -108,7 +108,7 @@ Create the file `mozconfig` in the `firefox-$VERSION` folder and add at least th
 
 Optionally you could include the following
 
-    ac_add_options --enable-optimize --disable-debug --enable-geckoview-lite
+    ac_add_options --enable-optimize --disable-debug --disable-tests
 
 ## 3. Configure the build
 
