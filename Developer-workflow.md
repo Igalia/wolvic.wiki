@@ -56,7 +56,8 @@ These are the instructions to compile Gecko and use it in Wolvic.
 
 | Wolvic release | Gecko version |
 | --- | --- |
-| > 1.8.3 | 140.8.0 |
+| 1.9.1 | 153.0 |
+| 1.8.3 - 1.9 | 140.8.0 |
 | 1.8.0 - 1.8.3 | 128.5.1 |
 | 1.7.x | 128.1.0 |
 | 1.6.x | 121.0.1 |
